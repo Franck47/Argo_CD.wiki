@@ -17,3 +17,7 @@ kubectl create namespace argocdkubectl apply -n argocd -f https://raw.githubuser
 ![image](https://github.com/Franck47/Argo_CD/assets/75793824/f683eb91-783e-4aca-9317-818261c851d9)
 
 
+
+
+
+
